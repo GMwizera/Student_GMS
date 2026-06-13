@@ -1,0 +1,32 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="StudentGMS.DesktopApp.MainWindow"
+        Title="Student Grade Management System"
+        Width="560" Height="560">
+
+  <StackPanel Margin="20" Spacing="12">
+
+    <TextBlock Text="Student Grade Management System"
+               FontSize="20" FontWeight="Bold" />
+
+    <!-- Type a name and grade, then click Add (keyboard + on-screen UI) -->
+    <TextBox x:Name="NameBox" Watermark="Student name" />
+    <TextBox x:Name="GradeBox" Watermark="Grade (0-100)" />
+
+    <!-- The buttons: each one does one of the required actions -->
+    <WrapPanel>
+      <Button Content="Add" Click="OnAdd" Margin="0,0,8,8" />
+      <Button Content="Show all" Click="OnShowAll" Margin="0,0,8,8" />
+      <Button Content="Search" Click="OnSearch" Margin="0,0,8,8" />
+      <Button Content="Average" Click="OnAverage" Margin="0,0,8,8" />
+      <Button Content="Highest / Lowest" Click="OnHighLow" Margin="0,0,8,8" />
+    </WrapPanel>
+
+    <!-- The list of students -->
+    <ListBox x:Name="StudentList" Height="240" />
+
+    <!-- A message line for results and errors -->
+    <TextBlock x:Name="Message" Text="Ready." TextWrapping="Wrap" />
+
+  </StackPanel>
+</Window>
