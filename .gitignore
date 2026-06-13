@@ -1,6 +1,7 @@
 # Build output
 bin/
 obj/
+.vscode
 
 # Rider / VS / VS Code
 .vs/
@@ -9,4 +10,4 @@ obj/
 
 # macOS
 .DS_Store
-.vscode
+
